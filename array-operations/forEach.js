@@ -1,0 +1,1 @@
+// forEach is a method used to loop through an array and execute a specific function for every single element in that list.
